@@ -1,0 +1,4 @@
+{
+  "name": "Xueqiu CLI",
+  "install": "bash .cursor/install.sh"
+}
