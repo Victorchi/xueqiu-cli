@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+*.egg
+.eggs/
+
+.memory/
+.playwright-mcp/
+.tmp*
+
+# Credentials — never commit tokens/cookies
+credentials.json
+*.credentials.json
+.credentials/
+.env
+.env.*
